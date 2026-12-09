@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Neoh – social carousel & grid guide (spec by Tosco)</title><meta property="og:image" content="slides/neoh-01.png">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--paper:#F3F0EA;--ink:#141414;--muted:#6B6862;--acc:#E4572E;--line:rgba(20,20,20,.14)}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--paper);color:var(--ink);font-family:'Inter Tight',sans-serif}
+.bar{background:var(--ink);color:#bdb8ae;font-size:12px;text-align:center;padding:8px 16px}
+.w{width:min(1180px,92vw);margin:0 auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+.logo{font-weight:700;font-size:20px;letter-spacing:-.03em}.logo i{color:var(--acc);font-style:normal}
+nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:22px}
+.eb{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--muted);display:flex;align-items:center;gap:12px}.eb:before{content:"";width:24px;height:1.5px;background:var(--acc)}
+h1{font-size:clamp(44px,7vw,92px);font-weight:600;letter-spacing:-.045em;line-height:.95;margin:22px 0 26px}
+h2{font-size:clamp(32px,4vw,52px);font-weight:600;letter-spacing:-.04em;line-height:1;margin:14px 0 18px}
+.s{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--acc);letter-spacing:-.01em}
+p.lead{font-size:19px;line-height:1.5;color:var(--muted);max-width:620px}
+section{padding:90px 0;border-bottom:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--ink);margin-top:56px}
+.stats div{padding:18px 18px 0 0;border-right:1px solid var(--line)}.stats div:last-child{border:0}
+.stats b{display:block;font-size:40px;font-weight:600;letter-spacing:-.04em}.stats span{font-size:13px;color:var(--muted)}
+.car{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 0 24px}
+.car img{height:min(560px,70vh);border-radius:10px;scroll-snap-align:start;box-shadow:0 18px 50px rgba(0,0,0,.12)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.two img,.two video{width:100%;border-radius:10px;box-shadow:0 18px 50px rgba(0,0,0,.12)}
+table{width:100%;border-collapse:collapse;font-size:15px}td{padding:14px 0;border-top:1px solid var(--line);vertical-align:baseline}td:first-child{color:var(--muted);width:30%}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}.chips div{border-radius:10px;height:120px;padding:14px;font-size:13px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid var(--line)}
+ul.r{list-style:none}ul.r li{padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.45}ul.r li b{display:inline-block;width:60px;font-family:'Instrument Serif';font-style:italic;font-weight:400;color:var(--acc);font-size:20px}
+footer{background:var(--ink);color:#9c978e;text-align:center;padding:60px 20px;font-size:13px;line-height:1.7}footer .sig{height:70px;margin-bottom:10px;filter:brightness(1.1)}
+@media(max-width:760px){.two,.stats{grid-template-columns:1fr}.chips{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<div class="bar">Independent spec for Neoh by Tosco · not affiliated with or endorsed by Neoh · sample copy for layout only</div>
+<div class="w"><header><div class="logo">neoh<i>.</i> <span style="font-weight:400;color:var(--muted);font-size:14px;letter-spacing:0">· social system by Tosco</span></div>
+<nav><a href="#carousel">Carousel</a><a href="#motion">Motion</a><a href="#grid">Grid</a><a href="#type">Type & colour</a></nav></header></div>
+
+<div class="w" style="padding:90px 0 40px"><div class="eb">Spec work · Instagram carousel + grid guide</div>
+<h1>Clean, not clinical. <span class="s">Strong, not loud.</span></h1>
+<p class="lead">A first carousel for the "aspirational longevity" direction, plus the grid, type and template rules that keep every future post consistent, built to drop into Figma.</p>
+<div class="stats"><div><b>5</b><span>Slide carousel, 1080 × 1350</span></div><div><b>1</b><span>Animated post, 6 s loop</span></div><div><b>6-col</b><span>Grid, 80 px margins, 24 px gutter</span></div><div><b>5</b><span>Reusable slide templates</span></div></div></div>
+
+<section id="carousel"><div class="w"><div class="eb">01 · The carousel</div><h2>Muscle is the new <span class="s">currency.</span></h2>
+<p class="lead" style="margin-bottom:34px">Cover → statement → list → photo + steps → follow. Swipe sideways to see all five.</p></div>
+<div class="w"><div class="car"><img src="slides/neoh-01.png" alt="Slide 1"><img src="slides/neoh-02.png" alt="Slide 2"><img src="slides/neoh-03.png" alt="Slide 3"><img src="slides/neoh-04.png" alt="Slide 4"><img src="slides/neoh-05.png" alt="Slide 5"></div></div></section>
+
+<section id="motion"><div class="w two"><div><div class="eb">02 · Animated post</div><h2>Motion that <span class="s">stays quiet.</span></h2>
+<p class="lead">Lines slide up inside a mask, one after another. The rule draws across, and a handwritten note finishes the frame. No bounces, no fades on headlines, nothing that feels like an ad.</p></div>
+<video src="slides/neoh-01-animated.mp4" autoplay muted loop playsinline></video></div></section>
+
+<section id="grid"><div class="w two"><div><div class="eb">03 · Grid guide</div><h2>One grid, <span class="s">every post.</span></h2>
+<table><tr><td>Canvas</td><td>1080 × 1350 (4:5 portrait)</td></tr><tr><td>Margins</td><td>80 px all sides, footer row 56 px from bottom</td></tr>
+<tr><td>Columns</td><td>6 columns, 24 px gutters</td></tr><tr><td>Baseline</td><td>24 px rhythm, every element sits on it</td></tr>
+<tr><td>Wordmark</td><td>Top right, always 80 px in</td></tr><tr><td>Eyebrow</td><td>Top left, accent dash + caps label</td></tr>
+<tr><td>Footer</td><td>Page count left, progress dots right</td></tr><tr><td>Photo slides</td><td>Full-bleed top 620 px, text grid below</td></tr></table></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px"><img src="slides/neoh-01-grid.png" alt="Grid overlay cover"><img src="slides/neoh-04-grid.png" alt="Grid overlay photo"></div></div></section>
+
+<section id="type"><div class="w two"><div><div class="eb">04 · Type & colour</div><h2>Typography <span class="s">does the work.</span></h2>
+<table><tr><td>Headline</td><td style="font-weight:600;font-size:28px;letter-spacing:-.045em">Inter Tight 600, −4.5%</td></tr>
+<tr><td>Accent word</td><td class="s" style="font-size:30px">Instrument Serif italic</td></tr>
+<tr><td>Body</td><td>Inter Tight 400, 34 px, muted</td></tr><tr><td>Eyebrow</td><td>Inter Tight 600, 22 px, +16% caps</td></tr>
+<tr><td>Notes</td><td>Handwritten (Tegaki), accent, one per slide max</td></tr>
+<tr><td>Scale (px)</td><td>150 / 120 / 96 / 48 / 34 / 22</td></tr></table>
+<p class="lead" style="margin-top:22px;font-size:15px">Swaps straight to Neoh's own brand fonts and colours from the brand kit.</p></div>
+<div><div class="chips"><div style="background:#F3F0EA">Paper<br>#F3F0EA</div><div style="background:#141414;color:#F3F0EA">Ink<br>#141414</div><div style="background:#6B6862;color:#F3F0EA">Muted<br>#6B6862</div><div style="background:#E4572E;color:#141414">Accent<br>#E4572E</div></div>
+<ul class="r" style="margin-top:34px"><li><b>01</b>One idea per slide. One accent word per headline.</li><li><b>02</b>Approved copy is placed exactly as supplied, never reworded.</li><li><b>03</b>Photography leads, type never sits on faces.</li><li><b>04</b>Accent used sparingly: dash, one word, one note.</li><li><b>05</b>Dark slide once per carousel, for rhythm.</li></ul></div></div></section>
+
+<footer><img class="sig" src="tk/mark_static.svg" alt="Tosco"><br>Designed by Tosco · Independent spec for Neoh, not affiliated with or endorsed by Neoh<br>Sample copy is for layout only; final copy comes from Neoh after TGA and AHPRA review · Photo area is a placeholder for Neoh's own shoot</footer>
+</body></html>
