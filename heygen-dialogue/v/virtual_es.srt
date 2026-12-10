@@ -1,0 +1,52 @@
+﻿1
+00:00:00,320 --> 00:00:01,880
+Gracias por tu tiempo, Daniel.
+
+2
+00:00:01,880 --> 00:00:04,940
+Mencionaste que los tratos se
+retrasan al final del proceso.
+
+3
+00:00:05,750 --> 00:00:10,010
+Así es, pero PipeLyft nos parece costoso
+para un equipo de nuestro tamaño.
+
+4
+00:00:10,710 --> 00:00:11,500
+Es justo.
+
+5
+00:00:11,500 --> 00:00:14,600
+¿Cuánto te cuesta un trato perdido?
+
+6
+00:00:15,190 --> 00:00:16,810
+Alrededor de quince mil.
+
+7
+00:00:17,390 --> 00:00:19,660
+¿Y cuántos se retrasan cada trimestre?
+
+8
+00:00:20,080 --> 00:00:21,380
+Tres, tal vez cuatro.
+
+9
+00:00:22,000 --> 00:00:27,780
+Si PipeLyft salva uno, el ROI cubre todo
+un año, conectándose directo a tu CRM.
+
+10
+00:00:28,520 --> 00:00:30,140
+Bien, eso cambia las cosas.
+
+11
+00:00:30,860 --> 00:00:32,160
+¿Cómo sería una prueba piloto?
+
+12
+00:00:32,680 --> 00:00:35,910
+Treinta días, dos representantes,
+y lo evaluamos juntos.
+

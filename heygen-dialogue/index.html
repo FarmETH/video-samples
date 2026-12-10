@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>HeyGen dialogue sample – sales training (by Tosco)</title><meta property="og:image" content="v/inperson_en.jpg">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--paper:#F3F0EA;--ink:#141414;--muted:#6B6862;--acc:#E4572E;--line:rgba(20,20,20,.14)}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--paper);color:var(--ink);font-family:'Inter Tight',sans-serif}
+.bar{background:var(--ink);color:#bdb8ae;font-size:12px;text-align:center;padding:8px 16px}
+.w{width:min(1180px,92vw);margin:0 auto}
+.eb{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--muted);display:flex;align-items:center;gap:12px}.eb:before{content:"";width:24px;height:1.5px;background:var(--acc)}
+h1{font-size:clamp(40px,6.4vw,84px);font-weight:600;letter-spacing:-.045em;line-height:.96;margin:22px 0 26px}
+h2{font-size:clamp(30px,3.6vw,46px);font-weight:600;letter-spacing:-.04em;line-height:1;margin:14px 0 18px}
+.s{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--acc);letter-spacing:-.01em}
+p.lead{font-size:18px;line-height:1.5;color:var(--muted);max-width:640px}
+section{padding:80px 0;border-top:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--ink);margin-top:50px}
+.stats div{padding:18px 18px 0 0;border-right:1px solid var(--line)}.stats div:last-child{border:0}
+.stats b{display:block;font-size:38px;font-weight:600;letter-spacing:-.04em}.stats span{font-size:13px;color:var(--muted)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 18px}.tabs button{font:inherit;font-size:15px;font-weight:600;padding:10px 18px;border-radius:99px;border:1.5px solid var(--ink);background:transparent;cursor:pointer}.tabs button.on{background:var(--ink);color:var(--paper)}
+video{width:100%;border-radius:12px;background:#000;box-shadow:0 22px 60px rgba(0,0,0,.16);display:block}
+.cap{font-size:14px;color:var(--muted);margin-top:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+table{width:100%;border-collapse:collapse;font-size:15px}th{text-align:left;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:0 0 10px}td{padding:13px 10px 13px 0;border-top:1px solid var(--line);vertical-align:baseline}td code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:rgba(20,20,20,.06);padding:2px 6px;border-radius:5px}
+ul.r{list-style:none}ul.r li{padding:13px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.45;display:grid;grid-template-columns:54px 1fr}ul.r li b{font-family:'Instrument Serif';font-style:italic;font-weight:400;color:var(--acc);font-size:20px}
+.script p{padding:9px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.45}.script b{display:inline-block;width:70px;color:var(--acc);font-weight:600}
+footer{background:var(--ink);color:#9c978e;text-align:center;padding:50px 20px;font-size:13px;line-height:1.7}
+@media(max-width:800px){.two,.stats{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bar">Sample built for a HeyGen specialist application · "PipeLyft" is a made-up product · Maya and Daniel are AI-generated, fictional people</div>
+<div class="w" style="padding:80px 0 60px"><div class="eb">HeyGen · Sales training dialogue · by Tosco</div>
+<h1>One script, two scenes, <span class="s">two languages.</span></h1>
+<p class="lead">A mini version of a training-video conversion: a two-speaker discovery call on handling the price objection, built as a virtual set and an in-person set, then translated into Spanish inside HeyGen with a Brand Glossary.</p>
+<div class="stats"><div><b>2</b><span>Speakers, same avatars and voices across every video</span></div><div><b>2</b><span>Scene sets: virtual call and in-person meeting</span></div><div><b>EN → ES</b><span>HeyGen video translation with lip sync</span></div><div><b>3</b><span>Glossary terms kept correct in both languages</span></div></div></div>
+
+<section><div class="w"><div class="eb">01 · The videos</div><h2>Handling the <span class="s">price objection.</span></h2>
+<div class="tabs" id="tabs"><button class="on" data-v="virtual_en" data-c="Virtual set, English. Speaker-view call tiles with name labels; cuts follow the speaker.">Virtual · English</button><button data-v="inperson_en" data-c="In-person set, English. Same script, voices and timing, cut as shot / reverse shot across the table.">In person · English</button><button data-v="virtual_es" data-c="Virtual set, Spanish. Translated with HeyGen video translation; voices and lip sync regenerated, glossary terms held.">Virtual · Spanish</button></div>
+<video id="vid" src="v/virtual_en.mp4" poster="v/virtual_en.jpg" controls playsinline preload="metadata"></video><p class="cap" id="cap">Virtual set, English. Speaker-view call tiles with name labels; cuts follow the speaker.</p></div></section>
+
+<section><div class="w two"><div><div class="eb">02 · Brand Glossary</div><h2>Key terms, <span class="s">said right.</span></h2>
+<p class="lead" style="margin-bottom:26px">The terms were loaded into a HeyGen Brand Glossary before any video was generated, so the same rules applied to both English sets and to the translation.</p>
+<table><tr><th>Term</th><th>English</th><th>Spanish</th><th>Translate?</th></tr>
+<tr><td><code>PipeLyft</code></td><td>pipe-lift</td><td>pipe-lift</td><td>Never</td></tr>
+<tr><td><code>ROI</code></td><td>ar · oh · eye</td><td>erre · o · i</td><td>Never</td></tr>
+<tr><td><code>CRM</code></td><td>see · ar · em</td><td>ce · erre · eme</td><td>Never</td></tr></table></div>
+<div><div class="eb">Result in the Spanish captions</div><div class="script" style="margin-top:22px">
+<p>Así es, pero <b style="width:auto">PipeLyft</b> nos parece costoso para un equipo de nuestro tamaño.</p>
+<p>Si <b style="width:auto">PipeLyft</b> salva uno, el <b style="width:auto">ROI</b> cubre todo un año, conectándose directo a tu <b style="width:auto">CRM</b>.</p>
+<p style="color:var(--muted)">All three terms came through untranslated. Full subtitle file: <a href="v/virtual_es.srt" style="color:var(--acc)">virtual_es.srt</a></p></div></div></div></section>
+
+<section><div class="w two"><div><div class="eb">03 · How it was built</div><h2>Consistency <span class="s">first.</span></h2>
+<ul class="r"><li><b>01</b><span>Two characters designed once, then reused: the same face, wardrobe and voice for Maya and Daniel in both sets.</span></li>
+<li><b>02</b><span>Four avatar looks (virtual and in-person for each speaker), framed to matching scale and eye level.</span></li>
+<li><b>03</b><span>Nine scenes per video in HeyGen's studio, one per line, so each turn can be revised without re-rendering the rest.</span></li>
+<li><b>04</b><span>Identical script, voices and scene order in both sets: both run 33.8 seconds.</span></li>
+<li><b>05</b><span>Glossary set before generation; Spanish made with HeyGen's translation tool, two speakers declared, then term-checked against the captions.</span></li></ul></div>
+<div><div class="eb">Script</div><div class="script" style="margin-top:22px">
+<p><b>Maya</b>Thanks for your time, Daniel. You mentioned deals slipping late in the pipeline.</p><p><b>Daniel</b>We do. But PipeLyft feels expensive for a team our size.</p><p><b>Maya</b>Fair. What does one lost deal cost you?</p><p><b>Daniel</b>Around fifteen thousand.</p><p><b>Maya</b>And how many slip each quarter?</p><p><b>Daniel</b>Three, maybe four.</p><p><b>Maya</b>So if PipeLyft saves one, the ROI covers a full year. And it plugs straight into your CRM.</p><p><b>Daniel</b>Okay, that changes things. What does a pilot look like?</p><p><b>Maya</b>Thirty days, two reps, and we measure it together.</p></div></div></div></section>
+
+<footer>Produced by Tosco · Made in HeyGen on the Free plan, so videos are 720p with the HeyGen watermark<br>Avatar III photo avatars · HeyGen Voice · Brand Glossary · Video Translation</footer>
+<script>const v=document.getElementById('vid'),c=document.getElementById('cap');document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');v.src='v/'+b.dataset.v+'.mp4';v.poster='v/'+b.dataset.v+'.jpg';c.textContent=b.dataset.c;v.play().catch(()=>{})});</script>
+</body></html>
