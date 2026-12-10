@@ -25,6 +25,18 @@ section{padding:90px 0;border-bottom:1px solid var(--line)}
 table{width:100%;border-collapse:collapse;font-size:15px}td{padding:14px 0;border-top:1px solid var(--line);vertical-align:baseline}td:first-child{color:var(--muted);width:30%}
 .chips{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}.chips div{border-radius:10px;height:120px;padding:14px;font-size:13px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid var(--line)}
 ul.r{list-style:none}ul.r li{padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.45}ul.r li b{display:inline-block;width:60px;font-family:'Instrument Serif';font-style:italic;font-weight:400;color:var(--acc);font-size:20px}
+.ig{width:min(460px,100%);margin:0 auto;background:#fff;border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.16);overflow:hidden;user-select:none}
+.ig-top{display:flex;align-items:center;gap:12px;padding:14px 16px}.ig-top b{display:block;font-size:14px}.ig-top span{font-size:12px;color:var(--muted)}
+.av{width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-weight:700}
+.ig-n{margin-left:auto;font-size:12px;background:rgba(20,20,20,.75);color:#fff;padding:4px 10px;border-radius:99px}
+.vp{position:relative;overflow:hidden;aspect-ratio:4/5;background:var(--paper);cursor:grab;touch-action:pan-y}.vp.drag{cursor:grabbing}
+.tr{display:flex;height:100%;transition:transform .55s cubic-bezier(.22,1,.36,1)}.tr.nt{transition:none}
+.sl{flex:0 0 100%;height:100%}.sl img,.sl video{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font-size:24px;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18);transition:opacity .25s}
+.prev{left:12px}.next{right:12px}.nav[disabled]{opacity:0;pointer-events:none}
+.ig-bot{display:flex;align-items:center;justify-content:space-between;padding:12px 16px 4px}.ic{font-size:18px;min-width:70px}.ic:last-child{text-align:right}
+.dt{display:flex;gap:5px}.dt i{width:6px;height:6px;border-radius:50%;background:#cfcac2;cursor:pointer;transition:all .3s}.dt i.on{background:var(--acc);transform:scale(1.25)}
+.cap{font-size:14px;padding:6px 16px 18px;line-height:1.45}.hint{text-align:center;color:var(--muted);font-size:13px;margin-top:18px}
 footer{background:var(--ink);color:#9c978e;text-align:center;padding:60px 20px;font-size:13px;line-height:1.7}footer .sig{height:70px;margin-bottom:10px;filter:brightness(1.1)}
 @media(max-width:760px){.two,.stats{grid-template-columns:1fr}.chips{grid-template-columns:1fr 1fr}}
 </style></head><body>
@@ -38,8 +50,21 @@ footer{background:var(--ink);color:#9c978e;text-align:center;padding:60px 20px;f
 <div class="stats"><div><b>5</b><span>Slide carousel, 1080 × 1350</span></div><div><b>1</b><span>Animated post, 6 s loop</span></div><div><b>6-col</b><span>Grid, 80 px margins, 24 px gutter</span></div><div><b>5</b><span>Reusable slide templates</span></div></div></div>
 
 <section id="carousel"><div class="w"><div class="eb">01 · The carousel</div><h2>Muscle is the new <span class="s">currency.</span></h2>
-<p class="lead" style="margin-bottom:34px">Cover → statement → list → photo + steps → follow. Swipe sideways to see all five.</p></div>
-<div class="w"><div class="car"><img src="slides/neoh-01.png" alt="Slide 1"><img src="slides/neoh-02.png" alt="Slide 2"><img src="slides/neoh-03.png" alt="Slide 3"><img src="slides/neoh-04.png" alt="Slide 4"><img src="slides/neoh-05.png" alt="Slide 5"></div></div></section>
+<p class="lead" style="margin-bottom:34px">Cover → statement → list → photo + steps → follow. Try it like the real post.</p></div>
+<div class="w"><div class="ig">
+ <div class="ig-top"><div class="av">n</div><div><b>neoh</b><span>Sponsored · Spec</span></div><div class="ig-n"><span id="cur">1</span> / 5</div></div>
+ <div class="vp" id="vp"><div class="tr" id="tr">
+  <div class="sl"><video src="slides/neoh-01-animated.mp4" poster="slides/neoh-01.png" autoplay muted loop playsinline></video></div>
+  <div class="sl"><img src="slides/neoh-02.png" alt="Slide 2" draggable="false"></div>
+  <div class="sl"><img src="slides/neoh-03.png" alt="Slide 3" draggable="false"></div>
+  <div class="sl"><img src="slides/neoh-04.png" alt="Slide 4" draggable="false"></div>
+  <div class="sl"><img src="slides/neoh-05.png" alt="Slide 5" draggable="false"></div>
+ </div>
+ <button class="nav prev" id="prev" aria-label="Previous slide">‹</button><button class="nav next" id="next" aria-label="Next slide">›</button></div>
+ <div class="ig-bot"><div class="ic">♡ &nbsp;💬 &nbsp;➤</div><div class="dt" id="dots"></div><div class="ic">⎘</div></div>
+ <p class="cap"><b>neoh</b> Muscle is the new currency. Swipe through our first strength series →</p>
+</div>
+<p class="hint">Drag, swipe, use the arrows, click the dots, or press ← → on your keyboard.</p></div></section>
 
 <section id="motion"><div class="w two"><div><div class="eb">02 · Animated post</div><h2>Motion that <span class="s">stays quiet.</span></h2>
 <p class="lead">Lines slide up inside a mask, one after another. The rule draws across, and a handwritten note finishes the frame. No bounces, no fades on headlines, nothing that feels like an ad.</p></div>
@@ -63,4 +88,15 @@ footer{background:var(--ink);color:#9c978e;text-align:center;padding:60px 20px;f
 <ul class="r" style="margin-top:34px"><li><b>01</b>One idea per slide. One accent word per headline.</li><li><b>02</b>Approved copy is placed exactly as supplied, never reworded.</li><li><b>03</b>Photography leads, type never sits on faces.</li><li><b>04</b>Accent used sparingly: dash, one word, one note.</li><li><b>05</b>Dark slide once per carousel, for rhythm.</li></ul></div></div></section>
 
 <footer><img class="sig" src="tk/mark_static.svg" alt="Tosco"><br>Designed by Tosco · Independent spec for Neoh, not affiliated with or endorsed by Neoh<br>Sample copy is for layout only; final copy comes from Neoh after TGA and AHPRA review · Photo area is a placeholder for Neoh's own shoot</footer>
-</body></html>
+<script>
+(()=>{const vp=document.getElementById('vp'),tr=document.getElementById('tr'),n=tr.children.length,dots=document.getElementById('dots'),cur=document.getElementById('cur'),pv=document.getElementById('prev'),nx=document.getElementById('next');let i=0;
+for(let k=0;k<n;k++){const d=document.createElement('i');d.onclick=()=>go(k);dots.appendChild(d)}
+function go(k){i=Math.max(0,Math.min(n-1,k));tr.classList.remove('nt');tr.style.transform=`translateX(${-i*100}%)`;[...dots.children].forEach((d,j)=>d.classList.toggle('on',j==i));cur.textContent=i+1;pv.disabled=i==0;nx.disabled=i==n-1;
+ const v=tr.querySelector('video');if(v){if(i==0){v.currentTime=0;v.play().catch(()=>{})}else v.pause()}}
+pv.onclick=()=>go(i-1);nx.onclick=()=>go(i+1);
+document.addEventListener('keydown',e=>{const r=vp.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;if(e.key=='ArrowRight')go(i+1);if(e.key=='ArrowLeft')go(i-1)});
+let x0=null,dx=0,w=1;vp.addEventListener('pointerdown',e=>{if(e.target.closest('.nav'))return;x0=e.clientX;dx=0;w=vp.offsetWidth;tr.classList.add('nt');vp.classList.add('drag');vp.setPointerCapture(e.pointerId)});
+vp.addEventListener('pointermove',e=>{if(x0===null)return;dx=e.clientX-x0;let r=dx/w;if((i==0&&r>0)||(i==n-1&&r<0))r*=.3;tr.style.transform=`translateX(${(-i+r)*100}%)`});
+const end=()=>{if(x0===null)return;vp.classList.remove('drag');x0=null;go(Math.abs(dx)>w*.15?i+(dx<0?1:-1):i)};vp.addEventListener('pointerup',end);vp.addEventListener('pointercancel',end);
+go(0)})();
+</script></body></html>
